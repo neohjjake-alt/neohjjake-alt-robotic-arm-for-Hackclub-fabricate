@@ -1,5 +1,5 @@
 ---
-"Dummy robot arm"
+title: "Dummy robot arm"
 
 description: "A 6 axis robot arm driven by a diy cycloidal or planetary drives.  A controller made from  2 mcu (arduino nano and an esp32 super c3). I plan to use topology optimization to reduce unnecessary weight while maintaining structural strength, potentially increasing payload capacity. Might add on a camera that can be connected to a thrifted linux host.\nI  aim to build a low-cost robotic arm using salvaged electronics, 3D-printed mechanisms, and custom control hardware (pref board style).\n\nDownloaded my images so time does not correlate with the time spent and the timestamp of the images"
 created_at: "2026-12-15"
